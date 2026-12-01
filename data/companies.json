@@ -19,8 +19,8 @@
     "Winter 2025",
     "Winter 2026"
   ],
-  "synced_at": "2026-11-23T23:38:01Z",
-  "count": 451,
+  "synced_at": "2026-12-01T01:31:43Z",
+  "count": 457,
   "companies": [
     {
       "id": 30028,
@@ -992,8 +992,8 @@
         "Lume Health"
       ],
       "website": "https://www.uselume.com",
-      "one_liner": "",
-      "long_description": "Lume was a banking app for nurses with earned wage access, student loan refinancing, and travel nurse jobs. Acquired by Vivian Health (an NYSE: IAC company) in 2022.",
+      "one_liner": "Banking platform purpose-built for healthcare professionals.",
+      "long_description": "Lume is the banking platform purpose-built for healthcare professionals. We offer earned wage access, student loan refinancing, and a career marketplace to help them grow their careers and get more from every paycheck.\n\nLume was acquired by Vivian Health (an NASDAQ: IAC company) in September 2022.",
       "batch": "Summer 2020",
       "status": "Inactive",
       "industry": "Healthcare",
@@ -1002,6 +1002,7 @@
         "Healthcare"
       ],
       "tags": [
+        "Fintech",
         "Healthcare"
       ],
       "all_locations": "New York City, NY, USA",
@@ -2345,6 +2346,43 @@
       "launched_at": 1624984149
     },
     {
+      "id": 24484,
+      "name": "Evidently AI",
+      "slug": "evidently-ai",
+      "former_names": [],
+      "website": "https://evidentlyai.com",
+      "one_liner": "Open-source monitoring for machine learning models",
+      "long_description": "We are building an open-source standard to monitor ML models in production. The tool is used by enterprise data science teams to operate their models reliably and detect and resolve issues.",
+      "batch": "Summer 2021",
+      "status": "Inactive",
+      "industry": "B2B",
+      "subindustry": "B2B -> Analytics",
+      "industries": [
+        "B2B",
+        "Analytics"
+      ],
+      "tags": [
+        "Developer Tools",
+        "Machine Learning",
+        "B2B",
+        "Open Source"
+      ],
+      "all_locations": "London, England, United Kingdom; San Francisco, CA, USA; Remote",
+      "regions": [
+        "United Kingdom",
+        "United States of America",
+        "Europe",
+        "America / Canada",
+        "Remote",
+        "Fully Remote"
+      ],
+      "team_size": 2,
+      "stage": "Early",
+      "url": "https://www.ycombinator.com/companies/evidently-ai",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ff0b16931b863f29fd0bd341fe033523a5e16dd6.png",
+      "launched_at": 1625666125
+    },
+    {
       "id": 24380,
       "name": "FastFarma",
       "slug": "fastfarma",
@@ -2627,7 +2665,7 @@
       "name": "Hypercontext",
       "slug": "hypercontext",
       "former_names": [],
-      "website": "https://hypercontext.com",
+      "website": null,
       "one_liner": "Meeting agendas, notes, & goals that tie back to your OKRs",
       "long_description": "Hypercontext helps managers run more effective meetings that tie back to their OKRs and is trusted by over 100k managers in companies like Netflix, Linkedin, and Facebook. \r\n\r\nManagers use our app to run their 1:1s, team meetings, and OKRs in one workflow that increases the odds of their team hitting their goals by 95%.",
       "batch": "Summer 2021",
@@ -6578,7 +6616,7 @@
       "name": "Lilac Labs",
       "slug": "lilac-labs",
       "former_names": [],
-      "website": "https://www.drive-thru.ai/",
+      "website": null,
       "one_liner": "We automate the person taking orders at drive-thrus with a voice AI",
       "long_description": "At Lilac, we automate the person taking order at the drive thru with a voice AI. We're building this for Quick Service Restaurants (QSRs) dealing with an historical labor shortage and rising wages.\r\n\r\nPrevious attempts at drive-thru voice ordering are costly to implement and have failed to deliver the accuracy and latency needed. It's now possible to build a voice interface that passes the threshold for a great customer experience.\r\n\r\nIn the United States, there are 200,000 Drive-Thrus handling 6 Billion visits a year. At 3 minutes per order, that's 34,000 human years spent on taking orders annually. Per location, on average we can deliver around $100,000 of value in terms of labor savings, upsell revenue lift, and training costs.",
       "batch": "Summer 2024",
@@ -11059,6 +11097,48 @@
       "launched_at": 1610503667
     },
     {
+      "id": 23399,
+      "name": "Rethoric",
+      "slug": "rethoric",
+      "former_names": [
+        "No name yet",
+        "workoutOS",
+        "wOS",
+        "Loup",
+        "Superstack",
+        "Superteam",
+        "Course Crafters"
+      ],
+      "website": "http://rethoric.com/ycombinator",
+      "one_liner": "LinkedIn content consultancy and scheduling platform for busy founders",
+      "long_description": "Rethoric is a LinkedIn content consultancy service and scheduling platform used by companies like Checkr, ClickUp, Storylane, Checkly, and 100+ startups and enterprises. We run your entire content operation from strategy to publishing, so you stay visible and top of mind with your ICP without spending time on it.\r\n\r\nOur platform replaces the usual agency workflow of Google Docs, review threads, and scheduling tools. You connect your LinkedIn and Slack, and everything shows up already written, scheduled, and ready to publish. ",
+      "batch": "Winter 2021",
+      "status": "Inactive",
+      "industry": "B2B",
+      "subindustry": "B2B -> Marketing",
+      "industries": [
+        "B2B",
+        "Marketing"
+      ],
+      "tags": [
+        "B2B",
+        "Social Media",
+        "Marketing"
+      ],
+      "all_locations": "San Diego, CA, USA; Remote",
+      "regions": [
+        "United States of America",
+        "America / Canada",
+        "Remote",
+        "Fully Remote"
+      ],
+      "team_size": 4,
+      "stage": "Early",
+      "url": "https://www.ycombinator.com/companies/rethoric",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c0f4a9dcc6bc70da6e6cdd8258616c7c1dee6f43.png",
+      "launched_at": 1613662142
+    },
+    {
       "id": 22664,
       "name": "SBX Robotics",
       "slug": "sbx-robotics",
@@ -11945,6 +12025,42 @@
       "launched_at": 1647011570
     },
     {
+      "id": 25590,
+      "name": "Emobi",
+      "slug": "emobi",
+      "former_names": [
+        "Laegacy Inc.",
+        "AeonCharge"
+      ],
+      "website": "https://www.emobi.ai",
+      "one_liner": "A single point integration for secure and automated EV charging.",
+      "long_description": "Emobi is a unified legal, financial, and technical infrastructure that delivers seamless, secure, and reliable EV charging across networks\u2014powering apps, fleets, and automakers while maximizing charger utilization. Our secure, fully automated charging technology, JustPlug, works instantly with no special hardware, software, or setup, making EV charging effortless.\r\n\r\nWith 122,000+ EV chargers integrated across the U.S. and Canada, Emobi is recognized as the largest EV charging ecosystem in North America. Backed by two provisional patents and 15+ enterprise customers, Emobi's technology is also trusted by the Department of Energy (DoE) and the Department of Transportation (DoT). To learn more, visit www.emobi.ai.",
+      "batch": "Winter 2022",
+      "status": "Inactive",
+      "industry": "B2B",
+      "subindustry": "B2B",
+      "industries": [
+        "B2B"
+      ],
+      "tags": [
+        "API",
+        "Energy",
+        "Electric Vehicles",
+        "AI",
+        "ML"
+      ],
+      "all_locations": "San Francisco, CA, USA",
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "team_size": 9,
+      "stage": "Early",
+      "url": "https://www.ycombinator.com/companies/emobi",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d33f8249b3bdf459257e46d019d4e6687e56a9c0.png",
+      "launched_at": 1642021051
+    },
+    {
       "id": 25820,
       "name": "Fello",
       "slug": "fello",
@@ -12078,6 +12194,44 @@
       "url": "https://www.ycombinator.com/companies/flowdeploy",
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2d5821bc4ff8ad8ac82401a9ffd37cd8adb868bc.png",
       "launched_at": 1643247528
+    },
+    {
+      "id": 25983,
+      "name": "Housewarming",
+      "slug": "housewarming",
+      "former_names": [
+        "Discz Music Inc.",
+        "Discz Music",
+        "Discz",
+        "discz",
+        "Verse"
+      ],
+      "website": "https://housewarming.me",
+      "one_liner": "Share casual moments with the people you care about",
+      "long_description": "Housewarming is social media and AI designed to bring you closer to your friends, not replace them or keep you isolated in an algorithm.\r\n\r\nWe've been building mega-viral consumer AI experiences since 2020. From the music discovery app Discz (1.5M users) to creative expression with Verse & Internet Bedroom (0-10 million users in 30 days, one of the fastest growing products of all-time) we like building at the frontier of technology in ways consumer truly love.\r\n\r\nHousewarming is our latest and most delightful product ever. Check it out, share moments with your friends, and let us know what you think :)",
+      "batch": "Winter 2022",
+      "status": "Inactive",
+      "industry": "Consumer",
+      "subindustry": "Consumer",
+      "industries": [
+        "Consumer"
+      ],
+      "tags": [
+        "Consumer",
+        "Entertainment",
+        "Social",
+        "AI"
+      ],
+      "all_locations": "New York City, NY, USA",
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "team_size": 4,
+      "stage": "Early",
+      "url": "https://www.ycombinator.com/companies/housewarming",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/8dc18b30f3ba3c2ca49e86ec5e15296059e9d89f.png",
+      "launched_at": 1647358465
     },
     {
       "id": 25644,
@@ -14624,6 +14778,34 @@
       "launched_at": 1710792793
     },
     {
+      "id": 29430,
+      "name": "BiteSight",
+      "slug": "bitesight",
+      "former_names": [],
+      "website": "http://bitesight.com",
+      "one_liner": "The video-first food delivery app. Imagine TikTok meets DoorDash.",
+      "long_description": "BiteSight shows users videos of food we think they will love from nearby restaurants and delivers it right to their door. \r\n\r\nZac and Lucious studied together at UT Austin. Zac did CS and AI Research, and Lucious built his first $1M ARR product while moonlighting at a YC startup at age 19..\r\n\r\nUberEats and DoorDash have become cluttered and impersonal super apps. They've created a $30B opportunity for a delivery app that puts the customer experience first by combining high-quality videos, recommendations, and social proof from your most trusted food critics - your friends.",
+      "batch": "Winter 2024",
+      "status": "Inactive",
+      "industry": "Consumer",
+      "subindustry": "Consumer -> Social",
+      "industries": [
+        "Consumer",
+        "Social"
+      ],
+      "tags": [],
+      "all_locations": "New York City, NY, USA",
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "team_size": 4,
+      "stage": "Early",
+      "url": "https://www.ycombinator.com/companies/bitesight",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/271fe2b65b962c0591e8700c14d977ce6c108e5c.png",
+      "launched_at": 1708458900
+    },
+    {
       "id": 29307,
       "name": "Blume Benefits",
       "slug": "blume-benefits",
@@ -14721,6 +14903,39 @@
       "url": "https://www.ycombinator.com/companies/dgi-apparel",
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ee1a0cab463910beae62d9d3212eb8390758edb8.png",
       "launched_at": 1706993476
+    },
+    {
+      "id": 29334,
+      "name": "Decipher AI",
+      "slug": "decipher-ai",
+      "former_names": [],
+      "website": "https://getdecipher.com",
+      "one_liner": "QA agents that write tests 10x faster with zero maintenance",
+      "long_description": "Decipher AI generates your E2E tests, maintains them as you ship, and catches issues before customers do. Plus, get alerted when users hit live bugs.\r\n\r\nUsed by the fastest shipping companies including Bilt, Arize, and Vial.",
+      "batch": "Winter 2024",
+      "status": "Inactive",
+      "industry": "B2B",
+      "subindustry": "B2B -> Engineering, Product and Design",
+      "industries": [
+        "B2B",
+        "Engineering, Product and Design"
+      ],
+      "tags": [
+        "Developer Tools",
+        "B2B",
+        "Enterprise Software",
+        "AI"
+      ],
+      "all_locations": "San Francisco, CA, USA",
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "team_size": 4,
+      "stage": "Early",
+      "url": "https://www.ycombinator.com/companies/decipher-ai",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/29585cd58ffa28775d545a62edb03b71fdea79f2.png",
+      "launched_at": 1708738486
     },
     {
       "id": 29311,
