@@ -19,8 +19,8 @@
     "Winter 2025",
     "Winter 2026"
   ],
-  "synced_at": "2026-12-01T01:31:43Z",
-  "count": 457,
+  "synced_at": "2026-12-08T01:38:20Z",
+  "count": 461,
   "companies": [
     {
       "id": 30028,
@@ -6254,6 +6254,40 @@
       "launched_at": 1687725846
     },
     {
+      "id": 28863,
+      "name": "Serra",
+      "slug": "serra",
+      "former_names": [],
+      "website": "https://www.serra.io/",
+      "one_liner": "Your 24/7 AI Sourcer",
+      "long_description": "Serra is an AI sourcer that fully automates candidate sourcing and outreach, finding ideal talent from LinkedIn, GitHub, Crunchbase, and your ATS. Companies hiring Serra skip sourcing entirely and simply get qualified interviews on their calendar.",
+      "batch": "Summer 2023",
+      "status": "Inactive",
+      "industry": "B2B",
+      "subindustry": "B2B -> Recruiting and Talent",
+      "industries": [
+        "B2B",
+        "Recruiting and Talent"
+      ],
+      "tags": [
+        "Recruiting",
+        "HR Tech",
+        "Enterprise Software",
+        "AI",
+        "AI Assistant"
+      ],
+      "all_locations": "San Francisco, CA, USA",
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "team_size": 8,
+      "stage": "Early",
+      "url": "https://www.ycombinator.com/companies/serra",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/57d670fdbee5d76264df1f401a8df996bf2097ac.png",
+      "launched_at": 1689272119
+    },
+    {
       "id": 28902,
       "name": "Sidenote",
       "slug": "sidenote",
@@ -6679,6 +6713,36 @@
       "launched_at": 1722007649
     },
     {
+      "id": 29725,
+      "name": "Promi",
+      "slug": "promi",
+      "former_names": [],
+      "website": "https://www.trypromi.com/",
+      "one_liner": "Providing quick product and design feedback via digital twins",
+      "long_description": "Promi provides product feedback in the form of customer interviews, URL walkthroughs, heatmaps, and more by creating digital twins of your existing customers. We ingest data from Posthog, Intercom, Stripe, etc. to create your personas from real product usage data. By factoring in how your customers actually interact with product features, we provide much more relevant and insightful feedback on what you are building.\r\n\r\nWe aren't trying to replace user research, but in our experiences most products don't have the time or budget to talk to real users. Getting synthetic feedback is the next best thing, and can/should be a part of launching any products.",
+      "batch": "Summer 2024",
+      "status": "Inactive",
+      "industry": "B2B",
+      "subindustry": "B2B -> Engineering, Product and Design",
+      "industries": [
+        "B2B",
+        "Engineering, Product and Design"
+      ],
+      "tags": [],
+      "all_locations": "San Francisco, CA, USA",
+      "regions": [
+        "United States of America",
+        "America / Canada",
+        "Remote",
+        "Partly Remote"
+      ],
+      "team_size": 2,
+      "stage": "Early",
+      "url": "https://www.ycombinator.com/companies/promi",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/cd853bd5965534bc6ccb3bd2ebe20fdb00753e2c.png",
+      "launched_at": 1722224133
+    },
+    {
       "id": 29793,
       "name": "RiskAngle",
       "slug": "riskangle",
@@ -6723,7 +6787,7 @@
       "name": "Storia AI",
       "slug": "storia-ai",
       "former_names": [],
-      "website": "https://storia.ai",
+      "website": null,
       "one_liner": "Open source AI copilot that knows your company's code and its context",
       "long_description": "With AI increasingly automating away code generation, software engineers will spend more time reading, judging, and architecting code rather than writing it. Storia is building an open-source copilot that knows a company's codebase and its context.\r\n\r\nWe are starting with Sage, a Perplexity-like agent for helping developers understand, judge, and generate software. Given an existing codebase, developers can ask Sage questions such as:\r\n1) Given my project\u2019s SLA and latency constraints, what is the appropriate underlying vector database to use? How would I incorporate it into my existing codebase?\r\n2) Why should I pick Redis over Milvus as my underlying vector store?\r\n3) Does this codebase in our organization still work and what steps are required for a complex integration with another library?\r\n\r\nSage\u2019s answers are directly supported by documentation and external references like GitHub, Stack Overflow, technical design documents, and project management software, preventing hallucinations. Today, Sage has up-to-date knowledge about open-source repositories (indexed daily). Tomorrow it will have a deep understanding of every line of code on the Internet. For teams, Sage will know about your private codebase too.\r\n\r\nNo group has yet solved how to build an AI system that comprehends a codebase and its context and can empower every developer to architect better code, faster. This requires new research advances because vanilla RAG and out-of-the-box LLMs aren\u2019t going to cut it. \r\n\r\nWe have 20+ years of software engineering and AI research experience. Julia worked on precursors of Gemini using contextual neural techniques before they were called \u201cRAG\u201d (and applied it to products like Google Keyboard and Pixel phones). Mihail built the earliest LLMs at Amazon Alexa and launched the first contextual deep learning conversational AI system in production at Alexa.\r\n",
       "batch": "Summer 2024",
@@ -10242,7 +10306,7 @@
         "Newzip",
         "Maindrop"
       ],
-      "website": null,
+      "website": "https://newsletter.jaymehoffman.com/four-years-of-pivots",
       "one_liner": "Maker of consumer crypto apps: Launchcaster, Frameboard, Maindrop",
       "long_description": "Launcher Labs made consumer crypto apps, including Launchcaster (acq by Orange DAO), a leading community for launching and discovering crypto projects; Frameboard, a visual curation app and protocol; Launcher Actions, a smart contract mini-app platform; and Maindrop, a Venmo for NFTs.",
       "batch": "Winter 2021",
@@ -11851,7 +11915,7 @@
       "former_names": [
         "Segna"
       ],
-      "website": "https://www.get-coffee.ai",
+      "website": null,
       "one_liner": "Instant, hyper-personalized, AI-powered outreach messages",
       "long_description": "Send targeted emails and LinkedIn messages that are as unique as the person receiving it. At scale.\r\n\r\n\ud83d\udcc8 2x your response rates\r\nEvery aspect of your outbound email - from the pitch and opener to the call-to-action - is personalized.\r\n\r\nOur AI uses trillions of bytes of data to create a deep understanding of your prospects to brew up the perfect message.\r\n\r\n\ud83d\udce8 Fully tailored in 10 seconds\r\nStill spending 10 minutes researching a prospect? \ud83e\udd71\r\nCoffeeAI does your research for you - we use tons of different sources of information to create an email that feels unique and thought out.\r\n\r\nLet us do the boring stuff so you can focus on building relationships - Or grab a coffee \u2615",
       "batch": "Winter 2022",
@@ -14938,6 +15002,42 @@
       "launched_at": 1708738486
     },
     {
+      "id": 29396,
+      "name": "EdgeTrace",
+      "slug": "edgetrace",
+      "former_names": [
+        "EdgeTrace AI",
+        "edgetrace"
+      ],
+      "website": "https://edgetrace.ai",
+      "one_liner": "Describe It. Find It. Act On It.",
+      "long_description": "EdgeTrace unifies your entire camera network into a single, powerful intelligence platform\u2013helping public safety teams detect threats faster, respond in real time, and protect the community.",
+      "batch": "Winter 2024",
+      "status": "Inactive",
+      "industry": "B2B",
+      "subindustry": "B2B",
+      "industries": [
+        "B2B"
+      ],
+      "tags": [
+        "GovTech",
+        "Computer Vision",
+        "B2B",
+        "Video",
+        "AI"
+      ],
+      "all_locations": "San Francisco, CA, USA",
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "team_size": 0,
+      "stage": "Early",
+      "url": "https://www.ycombinator.com/companies/edgetrace",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/1a5e9f714f08ee19fe05c995f4d3940b758e86ef.png",
+      "launched_at": 1710460608
+    },
+    {
       "id": 29311,
       "name": "Engines",
       "slug": "engines",
@@ -15003,6 +15103,37 @@
       "url": "https://www.ycombinator.com/companies/fileforge",
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6a97af94f2a8e762d28add9f85502c5647837362.png",
       "launched_at": 1702309637
+    },
+    {
+      "id": 29352,
+      "name": "Firebender",
+      "slug": "firebender",
+      "former_names": [],
+      "website": "https://firebender.com",
+      "one_liner": "Most powerful coding agent for Android engineers",
+      "long_description": "Firebender is the most powerful coding agent for Android engineering. \r\n\r\nOne-click install from the IntelliJ plugin marketplace to your IDE. It has context over your codebase and lets you use the best models for asking questions, debugging code, and writing full features.\r\n\r\nUnlike other AI assistants, Firebender has access to the emulator, compose previews, and LSP tools like finding usages, renaming variables/functions. It continuously stays up to date with the latest Android SDKs, libraries, and best practices, providing more accurate and relevant assistance for Android development.",
+      "batch": "Winter 2024",
+      "status": "Inactive",
+      "industry": "B2B",
+      "subindustry": "B2B -> Engineering, Product and Design",
+      "industries": [
+        "B2B",
+        "Engineering, Product and Design"
+      ],
+      "tags": [
+        "AI",
+        "AI Assistant"
+      ],
+      "all_locations": "San Francisco, CA, USA",
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "team_size": 1,
+      "stage": "Early",
+      "url": "https://www.ycombinator.com/companies/firebender",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b5e800727a4c7a60598b63b6fc7236d263fae085.png",
+      "launched_at": 1707094110
     },
     {
       "id": 29322,
